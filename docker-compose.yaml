@@ -1,0 +1,46 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fds-graph-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PG_HOST=CLASSIFIED
+      - PG_PORT=CLASSIFIED
+      - PG_DATABASE=CLASSIFIED
+      - PG_USER=CLASSIFIED
+      - PG_PASSWORD=CLASSIFIED
+      - SECRET_KEY=CLASSIFIED
+      - ALGORITHM=CLASSIFIED
+      - GOOGLE_CLIENT_ID=CLASSIFIED
+      - GOOGLE_CLIENT_SECRET=CLASSIFIED
+      - PORT=8000
+      - USER_AUTH=data-user
+      - PASS_AUTH=1234567891
+      - JWT_SECRET_KEY=your-secret-key-change-in-production
+      - GEMINI_PROJECT_ID=CLASSIFIED
+      - GEMINI_LOCATION=us-central1
+      - vertex=CLASSIFIED_ENCRYPTED_RESULT
+      - bq_dev=CLASSIFIED_ENCRYPTED_RESULT
+      - CHATBOT_API_USERNAME=admin
+      - CHATBOT_API_PASSWORD=secret
+      - GRAPH_API_USERNAME=data-user
+      - GRAPH_API_PASSWORD=1234567891
+      - GRAPH_API_BASE_URL=http://CLASSIFIED:5000
+      - CHATBOT_API_BASE_URL=http://CLASSIFIED:80
+      - TABLE_ENV=dev/prod
+      - MINIO_SERVER=minio:9000
+      - MINIO_ID=user.CLASSIFIED
+      - MINIO_KEY=CLASSIFIED_key
+      - MINIO_BUCKET=CLASSIFIED
+      - GCP_PROJECT_ID=your-gcp-project-id 
+      - BIGQUERY_DATASET=datamart_audit
+      - BIGQUERY_USER_TABLE=your-gcp-project-id.your-dataset-name.user_mngt
+
+
+    restart: unless-stopped
+  
+
+    

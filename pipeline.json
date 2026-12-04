@@ -1,0 +1,35 @@
+{
+  "appName": "be-new-fds-graph",
+  "productName": "big-data",
+  "sonarExcludePath":"pipeline.json, Dockerfile, app/api/customers.py, app/api/employee.py, app/services/bigquery_service.py, app/services/pg_service.py", 
+  "workDir": "/opt/sidik",
+  "port": "8000:8000",
+  "chatNotifWebHookURL": "https://chat.googleapis.com/v1/spaces/AAAAv4q3Fiw/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=vQJg7MZikWK54JmrTRPYwMasrKPbEh7TzJQ1hypZsS4%3D",
+  "DEV": {
+		"appServers": [
+			{
+				"serverIp": "10.253.11.194",
+				"serverPort": "1818",
+				"serverCredId": "finmod-dev-cred"
+			}
+		]
+	},
+  "STAGING": {
+		"appServers": [
+			{
+				"serverIp": "",
+				"serverPort": "",
+				"serverCredId": ""
+			}
+		]
+	},
+	"PROD": {
+		"appServers": [
+			{
+				"serverIp": "10.253.21.137",
+				"serverPort": "1818",
+				"serverCredId": "finmod-prod-cred"
+			}
+		]
+	}
+}
