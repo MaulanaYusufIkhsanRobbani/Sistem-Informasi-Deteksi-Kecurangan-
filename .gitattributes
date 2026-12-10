@@ -1,3 +1,17 @@
 backend-graph-service/data_fds_evidence_graph_koneksi.csv filter=lfs diff=lfs merge=lfs -text
 backend-graph-service/data_fds_evidence_graph_trx.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_cif_list.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_det_suspicious_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_fetch_caseid_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_fetch_suspicious_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_kredit.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_log_case_id.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_ml_customer.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_sum_suspicious_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_transaksi_kredit_suspicious_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_transaksi_nontunai.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_transaksi_tabungan_emas.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_transaksi_tabungan_suspicious_cust.csv filter=lfs diff=lfs merge=lfs -text
+data/hcms_emp_cur_data.csv filter=lfs diff=lfs merge=lfs -text
+data/fds_genai_result.csv filter=lfs diff=lfs merge=lfs -text
 *.csv filter=lfs diff=lfs merge=lfs -text
