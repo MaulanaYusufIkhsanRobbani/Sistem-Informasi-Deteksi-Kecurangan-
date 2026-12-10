@@ -1,0 +1,84 @@
+{
+  "name": "suspicious-customer-analysis",
+  "version": "1.0.0",
+  "description": "React application for analyzing suspicious customers from BigQuery data",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.19",
+    "@mui/material": "^5.14.20",
+    "@mui/x-charts": "^8.11.2",
+    "@mui/x-data-grid": "^6.18.2",
+    "@mui/x-date-pickers": "^6.18.2",
+    "@sigma/edge-curve": "^3.1.0",
+    "@tanstack/react-query": "^5.8.4",
+    "@xyflow/react": "^12.8.4",
+    "axios": "^1.7.4",
+    "date-fns": "^2.30.0",
+    "google-auth-library": "^10.3.0",
+    "graphology": "^0.26.0",
+    "graphology-layout-forceatlas2": "^0.10.1",
+    "graphology-types": "^0.24.8",
+    "iwanthue": "^2.0.0",
+    "jwt-decode": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-loading-indicators": "^1.0.1",
+    "react-router-dom": "^6.20.1",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.15.4",
+    "sigma": "^3.0.0",
+    "typescript": "^4.9.5",
+    "web-vitals": "^3.5.0",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "dev": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ],
+    "rules": {
+      "no-unused-vars": "off",
+      "no-debugger": "off",
+      "no-console": "off",
+      "react-hooks/exhaustive-deps": "off",
+      "react/jsx-uses-react": "off",
+      "react/react-in-jsx-scope": "off"
+    }
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/jest": "^27.5.2",
+    "@types/node": "^20.10.4",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "ajv": "^8.17.1",
+    "http-proxy-middleware": "^3.0.5",
+    "picomatch": "4.0.7",
+    "webpack": "^5.112.1",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": ">=22.23.4",
+    "npm": ">=10.9.9"
+  }
+}

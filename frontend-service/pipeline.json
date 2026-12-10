@@ -1,0 +1,38 @@
+{
+  "appName": "fe-new-fds-graph",
+  "productName": "big-data",
+  "sonarExcludePath":"pipeline.json, Dockerfile", 
+  "workDir": "/opt/fds",
+  "port": "3000:3000",
+  "chatNotifWebHookURL": "https://chat.googleapis.com/v1/spaces/AAAAv4q3Fiw/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=vQJg7MZikWK54JmrTRPYwMasrKPbEh7TzJQ1hypZsS4%3D",
+  "envdev": "env-fds-dev",
+  "envstg": "env-fds-stg",
+  "envprod": "env-fds-prod",
+  "DEV": {
+		"appServers": [
+			{
+				"serverIp": "10.253.11.194",
+				"serverPort": "1818",
+				"serverCredId": "finmod-dev-cred"
+			}
+		]
+	},
+  "STAGING": {
+		"appServers": [
+			{
+				"serverIp": "",
+				"serverPort": "",
+				"serverCredId": ""
+			}
+		]
+	},
+	"PROD": {
+		"appServers": [
+			{
+				"serverIp": "10.253.21.137",
+				"serverPort": "1818",
+				"serverCredId": "finmod-prod-cred"
+			}
+		]
+	}
+}

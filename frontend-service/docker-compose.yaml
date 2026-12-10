@@ -1,0 +1,11 @@
+services:
+  fds-fe:
+      build: 
+        context: .
+        dockerfile: Dockerfile
+      container_name: fds-fe
+      ports:
+        - "3000:3000"
+      restart: unless-stopped
+      env_file:
+        - .env

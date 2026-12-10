@@ -1,0 +1,44 @@
+steps:
+  # Build and push backend Docker image
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - 'asia-southeast2-docker.pkg.dev/pgd-dev-data-analytics/new-fds/be-new-fds'
+      - '.'
+
+  # Push backend image to Google Container Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'push'
+      - 'asia-southeast2-docker.pkg.dev/pgd-dev-data-analytics/new-fds/be-new-fds'
+
+  # Deploy backend to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - 'be-new-fds'
+      - '--image=asia-southeast2-docker.pkg.dev/pgd-dev-data-analytics/new-fds/be-new-fds'
+      - '--platform=managed'
+      - '--region=asia-southeast2'
+      - '--allow-unauthenticated'
+      - '--port=8000'
+      - '--memory=2Gi'
+      - '--cpu=1'
+      - '--max-instances=10'
+      - '--concurrency=80'
+      - '--timeout=900'
+      - '--set-env-vars=^|^PROJECT_ID=pgd-dev-data-analytics|DATASET_ID=datamart_audit|TABLE_ID=dm_det_nasabah_suspicious|GOOGLE_APPLICATION_CREDENTIALS=/app/cred/vertex.json|CORS_ORIGINS=*|DEBUG=false|HOST=0.0.0.0|CRM_PROJECT_ID=crm-production-335312|PGD_PROJECT_ID=pgd-dev-data-analytics|CRM_SA_PATH=/app/app/cred/crm.json|PGD_SA_PATH=/app/app/cred/bq_dev.json|REDIS_HOST=redis|REDIS_PORT=6379|REDIS_DB=0|REDIS_PASSWORD=|SECRET_KEY=you-never-gues-hahahaha|JWT_SECRET_KEY=secure-jwt-secret-key-change-in-production-2024|BACKEND_PASSWORD=1234567891'
+
+# Store the built images
+images:
+  - 'asia-southeast2-docker.pkg.dev/pgd-dev-data-analytics/new-fds/be-new-fds'
+
+# Build timeout
+timeout: '1200s'
+
+# Build options
+options:
+  machineType: 'E2_HIGHCPU_8'
