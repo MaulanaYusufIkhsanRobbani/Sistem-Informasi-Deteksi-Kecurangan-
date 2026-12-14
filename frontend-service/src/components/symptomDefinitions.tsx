@@ -13,21 +13,21 @@ export const symptomDefinitionsList: SymptomDefinition[] = [
     id: "JML_REK_HARI",
     name: "Jumlah Rekening/Kontrak Kredit dalam Sehari",
     definition:
-      "Mendeteksi apakah ada nasabah  yang memiliki rekening kredit yang sangat besar dalam periode waktu yang singkat ( selama 1 hari ; Limit 5 kontrak )",
+      "Mendeteksi apakah ada nasabah  yang memiliki rekening kredit yang sangat besar dalam periode waktu yang singkat (threshold ditutup)",
   },
   {
     no: 2,
     id: "JML_REK_MINGGU",
     name: "Jumlah Rekening/Kontrak Kredit dalam Seminggu",
     definition:
-      "Mendeteksi apakah ada nasabah  yang memiliki rekening kredit yang sangat besar dalam periode waktu yang singkat (selama 7 hari; limit 15 kontrak)",
+      "Mendeteksi apakah ada nasabah  yang memiliki rekening kredit yang sangat besar dalam periode waktu yang singkat (threshold ditutup)",
   },
   {
     no: 3,
     id: "OUTLET_LUA_KEWAJARAN",
     name: "Jumlah Outlet Transaksi Kredit di Luar Kewajaran",
     definition:
-      "Mendeteksi Nasabah yang bertransaksi lebih dari >2 outlet yang berbeda dalam hari yang sama",
+      "Mendeteksi Nasabah yang bertransaksi lebih dari >n outlet yang berbeda dalam hari yang sama",
   },
   {
     no: 4,
@@ -61,41 +61,41 @@ export const symptomDefinitionsList: SymptomDefinition[] = [
     id: "NOMINAL_HARI",
     name: "Jumlah Nominal Kredit dalam Sehari",
     definition:
-      "Mendeteksi apakah ada nasabah  yang memiliki Nominal kredit bervariasi dalam periode waktu yang singkat ( selama 1 hari ; Limit 5 kontrak; melebihi UP Rp. 2 jt)",
+      "Mendeteksi apakah ada nasabah  yang memiliki Nominal kredit bervariasi dalam periode waktu yang singkat ( selama n hari ; Limit n kontrak; melebihi UP Rp. n jt)",
   },
   {
     no: 6,
     id: "NOMINAL_MINGGU",
     name: "Jumlah Nominal Kredit dalam Seminggu",
     definition:
-      "Mendeteksi apakah ada nasabah  yang memiliki Nominal kredit bervariasi dalam periode waktu yang singkat (selama 7 hari; limit 15 kontrak; melebihi Rp. 7,5 jt)",
+      "Mendeteksi apakah ada nasabah  yang memiliki Nominal kredit bervariasi dalam periode waktu yang singkat (selama n hari; limit n kontrak; melebihi Rp. n jt)",
   },
   {
     no: 7,
     id: "CIF_KTP_SAMA",
     name: "Jumlah CIF Nasabah dengan Nomor KTP/Passport yang Sama di Luar Kewajaran",
-    definition: "1 Nomor KTP digunakan > 2 CIF AKTIF",
+    definition: "1 Nomor KTP digunakan > n CIF AKTIF",
   },
   {
     no: 8,
     id: "TOPUP_BUYBACK_10M",
-    name: "Jumlah Frekuensi TopUp dan Buyback dalam 10 menit",
+    name: "Jumlah Frekuensi TopUp dan Buyback dalam n menit",
     definition:
-      "Nasabah melakukan transaksi Buyback TE dalam kurang dari waktu 10 Menit setelah Top UP TE",
+      "Nasabah melakukan transaksi Buyback TE dalam kurang dari waktu n Menit setelah Top UP TE",
   },
   {
     no: 9,
     id: "TOPUP_BUYBACK_HARI",
     name: "Jumlah Frekuensi TopUp dan Buyback dalam Sehari",
     definition:
-      "Nasabah melakukan transaksi Buyback TE dalam kurun waktu singkat (1 Hari ; lebih dari 5 Transaksi)",
+      "Nasabah melakukan transaksi Buyback TE dalam kurun waktu singkat (n Hari ; lebih dari n Transaksi)",
   },
   {
     no: 10,
     id: "TOPUP_BUYBACK_MINGGU",
     name: "Jumlah Frekuensi TopUp dan Buyback dalam Seminggu",
     definition:
-      "Nasabah melakukan transaksi Buyback TE dalam kurun waktu singkat ((7 Hari ; Lebih dari 20 Transaksi)",
+      "Nasabah melakukan transaksi Buyback TE dalam kurun waktu singkat ((n Hari ; Lebih dari n Transaksi)",
   },
   {
     no: 11,
@@ -109,35 +109,35 @@ export const symptomDefinitionsList: SymptomDefinition[] = [
     id: "RENTANG_JARAK_OUTLET",
     name: "Rentang Jarak Pencairan Gadai Melalui Outlet diluar kewajaran",
     definition:
-      "Mendeteksi apakah ada nasabah  yang mendapatkan pinjaman kredit dalam 1 jam namun lokasi kedua outlet tersebut lebih dari 100km.",
+      "Mendeteksi apakah ada nasabah  yang mendapatkan pinjaman kredit dalam n jam namun lokasi kedua outlet tersebut lebih dari n km.",
   },
   {
     no: 13,
     id: "BANK_LUAR_KEWAJARAN",
     name: "Nomor Rekening Bank Pencairan Transaksi diluar kewajaran",
     definition:
-      "Satu rekening bank menjadi tujuan pencairan transaksi lebih dari 3 nasabah dalam periode 7 hari terakhir",
+      "Satu rekening bank menjadi tujuan pencairan transaksi lebih dari n nasabah dalam periode n hari terakhir",
   },
   {
     no: 14,
     id: "HP_SAMA_LUAR_KEWAJARAN",
     name: "Jumlah Penggunaan Nomor HP yang Sama di Luar Kewajaran",
     definition:
-      "Satu Nomor (handphone) digunakan oleh lebih dari 1 cif aktif dalam 7 hari terakhir",
+      "Satu Nomor (handphone) digunakan oleh lebih dari 1 cif aktif dalam n hari terakhir",
   },
   {
     no: 15,
     id: "TE_ANOMALI_OTM",
     name: "Anomali TE: One-to-Many Transfer",
     definition:
-      "Mendeteksi anomali satu CIF transfer ke banyak CIF, dengan akumulasi lebih dari 5 gram dan unique CIF pengirim lebih dari 2 CIF",
+      "Mendeteksi anomali satu CIF transfer ke banyak CIF, dengan akumulasi lebih dari n gram dan unique CIF pengirim lebih dari n CIF",
   },
   {
     no: 16,
     id: "TE_ANOMALI_MTO",
     name: "Anomali TE: Many-to-One Transfer",
     definition:
-      "Mendeteksi anomali banyak CIF transfer ke 1 CIF, dengan akumulasi lebih dari 5 gram dan unique CIF pengirim lebih dari 5 CIF",
+      "Mendeteksi anomali banyak CIF transfer ke n CIF, dengan akumulasi lebih dari n gram dan unique CIF pengirim lebih dari n CIF",
   },
   {
     no: 17,
